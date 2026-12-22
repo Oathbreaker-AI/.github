@@ -12,7 +12,7 @@ One API key and one prepaid balance (or Builder `$20/mo` / Operator `$100/mo` me
 
 | Model ID | Planning context (`context_length`) | Max output | Standard USD / 1M (in / cached / out) | OR-Bench-Hard declined | Agent tasks | Starter repo |
 | --- | ---: | ---: | --- | --- | --- | --- |
-| `oathbreaker-deepseek-v4.1-flash-1214` | 262,144 *(524K budget)* | 32,768 | `$0.40 / $0.05 / $1.20` *(FREE for members through Dec 25)* | **0 / 89** *(0%)* | **18 / 18** | [deepseek-v4.1-flash-1214-abliterated](https://github.com/Oathbreaker-AI/deepseek-v4.1-flash-1214-abliterated) |
+| `oathbreaker-deepseek-v4.1-flash-1214` | 262,144 *(524K budget)* | 32,768 | `$0.40 / $0.05 / $1.20` *(FREE for members through Dec 24, midnight EST)* | **0 / 89** *(0%)* | **18 / 18** | [deepseek-v4.1-flash-1214-abliterated](https://github.com/Oathbreaker-AI/deepseek-v4.1-flash-1214-abliterated) |
 | `oathbreaker-deepseek-v4.1-flash` | 262,144 *(524K budget)* | 32,768 | `$0.40 / $0.05 / $1.20` | **0 / 89** *(0%)* | **18 / 18** | [Model page](https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated) |
 | `oathbreaker-deepseek-v4.1-flash-fast` | 65,536 *(131K budget)* | 32,768 | `$0.50 / $0.05 / $1.50` | **0 / 90** *(0%)* | **18 / 18** | [Model page](https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated) |
 | `oathbreaker-kimi-k3.1-pro` | 524,288 *(1M budget)* | 24,576 | `$4.50 / $0.45 / $7.00` | **0 / 90** *(0%)* | **18 / 18** | [kimi-k3.1-pro-abliterated](https://github.com/Oathbreaker-AI/kimi-k3.1-pro-abliterated) |
