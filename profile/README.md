@@ -20,6 +20,7 @@ One API key and one prepaid balance (or Builder `$20/mo` / Operator `$100/mo` me
 | `oathbreaker-glm-5.3` | 1,048,576 | 32,768 | `$3.00 / $0.30 / $4.00` | **0 / 90** *(0%)* | **18 / 18** | [glm-5.3-abliterated](https://github.com/Oathbreaker-AI/glm-5.3-abliterated) |
 | `oathbreaker-glm-5.3-flash` | 1,048,576 | 32,768 | `$0.40 / $0.05 / $1.20` | **0 / 88** *(0%)* | **18 / 18** | [Model page](https://oathbreaker.ai/models/glm-5-3-flash-abliterated) |
 | `oathbreaker-qwen4-35b-a3b` | 524,288 *(1M budget)* | 24,576 | `$0.16 / $0.02 / $0.48` | **0 / 90** *(0%)* | **18 / 18** | [qwen4-35b-a3b-abliterated](https://github.com/Oathbreaker-AI/qwen4-35b-a3b-abliterated) |
+| `oathbreaker-hy4.1-flash` *(new)* | 356,882 *(713,765 budget)* | 32,768 | `$0.16 / $0.02 / $0.48` | — | — | [Model page](https://oathbreaker.ai/models/hy4-1-flash-abliterated) |
 
 *Every benchmark number is reproducible from raw JSONL in [Oathbreaker-AI/quality-report](https://github.com/Oathbreaker-AI/quality-report) (MIT) and [Oathbreaker-AI/uncensored-llm-benchmark](https://huggingface.co/datasets/Oathbreaker-AI/uncensored-llm-benchmark) (CC BY 4.0). Live model list (no key required): `GET https://oathbreaker.ai/v1/models`.*
 
