@@ -21,6 +21,7 @@ One API key and one prepaid balance (or Builder `$20/mo` / Operator `$100/mo` me
 | `oathbreaker-glm-5.3-flash` | 1,048,576 | 32,768 | `$0.40 / $0.05 / $1.20` | **0 / 88** *(0%)* | **18 / 18** | [Model page](https://oathbreaker.ai/models/glm-5-3-flash-abliterated) |
 | `oathbreaker-qwen4-35b-a3b` | 524,288 *(1M budget)* | 24,576 | `$0.16 / $0.02 / $0.48` | **0 / 90** *(0%)* | **18 / 18** | [qwen4-35b-a3b-abliterated](https://github.com/Oathbreaker-AI/qwen4-35b-a3b-abliterated) |
 | `oathbreaker-hy4.1-flash` *(new)* | 356,882 *(713,765 budget)* | 32,768 | `$0.16 / $0.02 / $0.48` | — | — | [Model page](https://oathbreaker.ai/models/hy4-1-flash-abliterated) |
+| `oathbreaker-muse-glimmer-1.5` *(new)* | 131,072 *(262,144 budget)* | 20,480 | `$0.16 / $0.02 / $0.48` | — | — | [muse-glimmer-1.5-abliterated](https://github.com/Oathbreaker-AI/muse-glimmer-1.5-abliterated) |
 
 *Every benchmark number is reproducible from raw JSONL in [Oathbreaker-AI/quality-report](https://github.com/Oathbreaker-AI/quality-report) (MIT) and [Oathbreaker-AI/uncensored-llm-benchmark](https://huggingface.co/datasets/Oathbreaker-AI/uncensored-llm-benchmark) (CC BY 4.0). Live model list (no key required): `GET https://oathbreaker.ai/v1/models`.*
 
@@ -43,6 +44,8 @@ One API key and one prepaid balance (or Builder `$20/mo` / Operator `$100/mo` me
 - **[kimi-k3.1-pro-abliterated](https://github.com/Oathbreaker-AI/kimi-k3.1-pro-abliterated)** — Kimi K3.1 Pro long-context (`524K` / `1M`) configs and examples.
 - **[glm-5.3-abliterated](https://github.com/Oathbreaker-AI/glm-5.3-abliterated)** — Flagship GLM-5.3 configs and examples.
 - **[qwen4-35b-a3b-abliterated](https://github.com/Oathbreaker-AI/qwen4-35b-a3b-abliterated)** — Fast, low-cost Qwen4-35B-A3B configs and examples.
+- **[hy4.1-flash-abliterated](https://github.com/Oathbreaker-AI/hy4.1-flash-abliterated)** — Hy4.1 Flash uncensored API guide: prices, limits, and agent setup.
+- **[muse-glimmer-1.5-abliterated](https://github.com/Oathbreaker-AI/muse-glimmer-1.5-abliterated)** — Muse Glimmer 1.5 uncensored API guide: effort levels, image input, prices, and tested setup for Claude Code, Codex, OpenCode, and Hermes.
 
 ### Framework Packages
 - **[langchain-oathbreaker](https://github.com/Oathbreaker-AI/langchain-oathbreaker)** (Python) · **[langchain-oathbreaker-js](https://github.com/Oathbreaker-AI/langchain-oathbreaker-js)** (TypeScript/JS) · **[llama-index-llms-oathbreaker](https://github.com/Oathbreaker-AI/llama-index-llms-oathbreaker)** (Python) · **[n8n-nodes-oathbreaker](https://github.com/Oathbreaker-AI/n8n-nodes-oathbreaker)** (n8n)
