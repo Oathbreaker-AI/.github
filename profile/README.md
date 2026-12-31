@@ -36,6 +36,7 @@ One API key and one prepaid balance (or Builder `$20/mo` / Operator `$100/mo` me
 ### Agent Integrations & MCP
 - **[oathbreaker-mcp](https://github.com/Oathbreaker-AI/oathbreaker-mcp)** — Official MCP server (`ai.oathbreaker/oathbreaker`) for Claude Code, Codex, Cursor, and OpenCode.
 - **[hermes-oathbreaker](https://github.com/Oathbreaker-AI/hermes-oathbreaker)** — Official Hermes Agent provider plugin (`hermes plugins install oathbreaker-provider`).
+- **[uncensored-claude-code](https://github.com/Oathbreaker-AI/uncensored-claude-code)** — Uncensored Claude Code: tested settings for three setups, permission rules, and a setup check.
 - **[api-examples](https://github.com/Oathbreaker-AI/api-examples)** — Python, JavaScript, C++, LangChain, LlamaIndex, CrewAI, and coding-agent quickstarts.
 
 ### Model Starter Repos
