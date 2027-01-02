@@ -2,7 +2,7 @@
 
 **Abliterated (uncensored) open-weight LLM API for coding agents** — one OpenAI- and Anthropic-compatible endpoint (`https://oathbreaker.ai/v1`) for **Claude Code**, **Codex**, **OpenCode**, **OpenClaw**, and **Hermes Agent**, plus open-source abliteration tooling ([Oathburn](https://github.com/Oathbreaker-AI/oathburn)) and public reproducible benchmarks ([quality-report](https://github.com/Oathbreaker-AI/quality-report)).
 
-[Website](https://oathbreaker.ai) · [Models](https://oathbreaker.ai/models) · [Benchmarks](https://oathbreaker.ai/benchmarks) · [Agent Setup](https://oathbreaker.ai/agents) · [Pricing](https://oathbreaker.ai/pricing) · [Oathbreaker Cloud](https://oathbreaker.ai/cloud) · [Hugging Face](https://huggingface.co/Oathbreaker-AI)
+[Website](https://oathbreaker.ai) · [Models](https://oathbreaker.ai/models) · [Uncensored LLM API](https://oathbreaker.ai/uncensored-llm-api) · [Benchmarks](https://oathbreaker.ai/benchmarks) · [Agent Setup](https://oathbreaker.ai/agents) · [Pricing](https://oathbreaker.ai/pricing) · [Oathbreaker Cloud](https://oathbreaker.ai/cloud) · [Hugging Face](https://huggingface.co/Oathbreaker-AI)
 
 ---
 
